@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PeakCut helps creators turn long videos and livestreams into short, captioned vertical clips. Self-hosted and powered by your chosen AI provider.">
+  <meta name="theme-color" content="#0b1020">
+  <title>PeakCut — Turn long videos into standout clips</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#111a2e; --text:#f4f7ff; --muted:#aab6cc; --line:#26334c; --accent:#8b7cff; --cyan:#57d8df; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:radial-gradient(ellipse at 75% 0%,#24204d 0,transparent 36%),var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+    a { color:inherit; }
+    .wrap { width:min(1080px,calc(100% - 40px)); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:11px; font-weight:800; font-size:1.25rem; letter-spacing:-.04em; text-decoration:none; }
+    .mark { width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--cyan));color:#08101e;font-weight:900; }
+    nav { display:flex; flex-wrap:wrap; gap:22px; }
+    nav a,.footer a { color:var(--muted); text-decoration:none; font-size:.94rem; }
+    nav a:hover,.footer a:hover { color:var(--text); }
+    .hero { padding:94px 0 78px; max-width:820px; }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:.16em; font-weight:750; font-size:.78rem; }
+    h1 { font-size:clamp(2.6rem,7vw,5.1rem); line-height:1.04; letter-spacing:-.065em; margin:18px 0 22px; }
+    .gradient { background:linear-gradient(100deg,#b8aaff,#6ce5e4); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .lead { color:var(--muted); font-size:1.18rem; max-width:680px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:700; border:1px solid var(--line); }
+    .primary { background:linear-gradient(100deg,var(--accent),var(--cyan)); color:#09101d; border:0; }
+    .section { padding:62px 0; border-top:1px solid var(--line); }
+    h2 { font-size:clamp(1.8rem,4vw,2.5rem); line-height:1.15; letter-spacing:-.04em; margin:0 0 14px; }
+    .sub { color:var(--muted); max-width:700px; margin:0 0 28px; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .card { background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.018)); border:1px solid var(--line); border-radius:18px; padding:23px; }
+    .card h3 { margin:0 0 8px; font-size:1.08rem; }
+    .card p { margin:0; color:var(--muted); }
+    .steps { counter-reset:step; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+    .step:before { counter-increment:step; content:"0" counter(step); display:block; color:var(--cyan); font-weight:800; font-size:.9rem; margin-bottom:12px; }
+    .notice { padding:18px 20px; border:1px solid #425078; border-radius:14px; background:rgba(139,124,255,.08); color:var(--muted); }
+    .footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    .footer-links { display:flex; flex-wrap:wrap; gap:18px; }
+    @media(max-width:700px) { header { align-items:flex-start; flex-direction:column; } nav { gap:14px; } .hero { padding:68px 0 58px; } .grid,.steps { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./" aria-label="PeakCut home"><span class="mark">P</span><span>PeakCut</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#workflow">How it works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">AI-assisted video clipping</div>
+        <h1>Turn long videos into <span class="gradient">standout short clips.</span></h1>
+        <p class="lead">PeakCut helps creators find engaging moments in long videos and livestreams, shape them into vertical clips, and add captions ready for short-form platforms.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/haziqahmedqasmi/PeakCut" target="_blank" rel="noopener noreferrer">View the open-source project</a>
+          <a class="btn" href="#features">Explore features</a>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <h2>Make more from the videos you already have.</h2>
+        <p class="sub">A creator-focused workflow for turning longer content into short-form edits.</p>
+        <div class="grid">
+          <article class="card"><h3>Find clip-worthy moments</h3><p>Analyze a video transcript and audio to identify moments that may work well as short clips.</p></article>
+          <article class="card"><h3>Vertical-ready edits</h3><p>Turn selected moments into 9:16 clips with on-screen captions and configurable visual styles.</p></article>
+          <article class="card"><h3>Livestream highlights</h3><p>Record supported livestreams and create clips while a stream is running.</p></article>
+          <article class="card"><h3>Choose your AI provider</h3><p>Connect a supported AI service using your own provider credentials, or use a compatible local model.</p></article>
+          <article class="card"><h3>Creator workspaces</h3><p>Organize creators, channels, clip preferences, posting rules, and activity in one place.</p></article>
+          <article class="card"><h3>Publishing integrations</h3><p>Connect supported social accounts to queue or publish finished clips, subject to each platform's permissions and approval requirements.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="workflow">
+        <h2>A simple clipping workflow.</h2>
+        <p class="sub">Bring in content, review the suggested moments, then decide what you want to export or publish.</p>
+        <div class="steps">
+          <article class="card step"><h3>Add your content</h3><p>Provide a supported video link or upload a video file.</p></article>
+          <article class="card step"><h3>Review the clips</h3><p>Check the selected moments, captions, framing, and titles before using them.</p></article>
+          <article class="card step"><h3>Export or publish</h3><p>Save your finished clips or use an available, authorized publishing integration.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <h2>Built for creator workflows.</h2>
+        <p class="sub">PeakCut is a self-hosted, AI-assisted clipping project. It is designed to run on a computer or server that you control, with AI services configured by the operator.</p>
+        <div class="notice">You remain responsible for having the rights and permissions needed to download, edit, and publish source videos. Social-platform features depend on the relevant platform's API access, user authorization, and review status. PeakCut is an independent project and is not endorsed by TikTok, YouTube, Instagram, Twitch, or Kick.</div>
+      </section>
+
+      <section class="section" id="contact">
+        <h2>Questions or support?</h2>
+        <p class="sub">For questions about this PeakCut project or its website, contact us by email.</p>
+        <p><a class="btn" href="mailto:glasiourwala@gmail.com">glasiourwala@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© 2026 PeakCut. Independent project.</div>
+      <div class="footer-links">
+        <a href="./terms.html">Terms of Service</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:glasiourwala@gmail.com">Contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
